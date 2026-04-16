@@ -21,4 +21,5 @@ urlpatterns = [
     path('admin/', admin.site.urls),
     path("", include("apps.common.urls")),
     path("api/v1/", include("apps.users.urls")),
+    path("api/v1/", include("apps.recommendation.urls"))
 ]
